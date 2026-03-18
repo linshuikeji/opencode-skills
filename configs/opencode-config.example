@@ -1,0 +1,49 @@
+# Opencode 配置文件示例
+# 复制此文件到 ~/.config/opencode/ 并根据需要修改
+
+# 端口配置
+OPENCODE_DEFAULT_PORT=4096
+OPENCODE_WEB_PORT=4096
+OPENCODE_SERVE_PORT=4096
+OPENCODE_ACP_PORT=4096
+
+# 主机配置
+OPENCODE_DEFAULT_HOST=127.0.0.1
+OPENCODE_WEB_HOST=127.0.0.1
+OPENCODE_SERVE_HOST=127.0.0.1
+OPENCODE_ACP_HOST=127.0.0.1
+
+# 缓存配置
+OPENCODE_CACHE_DIR=~/.local/share/opencode/cache
+OPENCODE_MAX_CACHE_SIZE=1024  # MB
+
+# 性能配置
+OPENCODE_MAX_MEMORY=4096  # MB
+OPENCODE_NUM_WORKERS=4
+
+# 网络配置
+OPENCODE_PROXY=http://proxy.example.com:8080
+
+# 日志配置
+OPENCODE_LOG_LEVEL=INFO
+OPENCODE_LOG_FILE=~/.local/share/opencode/log/opencode.log
+
+# 安全配置
+OPENCODE_SERVER_PASSWORD=""
+OPENCODE_ALLOW_ORIGIN="*"
+
+# 输出目录
+OPENCODE_OUTPUT_DIR=/home/linshui/.openclaw/workspace
+
+# 自定义命令
+OPENCODE_CUSTOM_COMMANDS="
+  # 自定义命令示例
+  alias opencode-web='opencode web --port $OPENCODE_WEB_PORT'
+  alias opencode-serve='opencode serve --port $OPENCODE_SERVE_PORT'
+"
+
+# 环境变量
+export OPENCODE_DEFAULT_PORT
+export OPENCODE_DEFAULT_HOST
+export OPENCODE_CACHE_DIR
+export OPENCODE_OUTPUT_DIR
